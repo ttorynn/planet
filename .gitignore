@@ -1,0 +1,6 @@
+CLAUDE.md
+.env
+node_modules/
+web/.svelte-kit/
+web/build/
+/planet
